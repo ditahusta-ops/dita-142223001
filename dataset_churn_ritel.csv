@@ -1,0 +1,501 @@
+CustomerID,Usia,Jenis_Kelamin,Kota,Lama_Member_Bulan,Total_Pembelian,Rata_Nilai_Order,Hari_Sejak_Pembelian_Terakhir,Kategori_Favorit,Total_Pengeluaran,Pct_Diskon,Jumlah_Komplain,Skor_Pelanggan,Churn
+C0001,58,Laki-laki,Surabaya,36,63,485261,53,Kosmetik,30571443,59.3,8,1.3,1
+C0002,19,Laki-laki,Bandung,30,130,1223937,288,Fashion,159111810,57.3,8,2.7,1
+C0003,35,Laki-laki,Jakarta,55,88,591849,111,Grocery,52082712,8.2,6,1.4,1
+C0004,56,Perempuan,Surabaya,59,138,293411,194,Elektronik,40490718,44.2,10,3.5,1
+C0005,54,Laki-laki,Malang,6,59,1557483,41,Fashion,91891497,69.3,6,2.1,1
+C0006,41,Laki-laki,Yogyakarta,46,54,1356842,360,Kosmetik,73269468,51.8,9,3.5,1
+C0007,33,Laki-laki,Makassar,49,70,1979571,328,Kosmetik,138569970,44.6,10,2.3,1
+C0008,21,Laki-laki,Surabaya,41,103,572095,109,Olahraga,58925785,70.1,5,1.9,1
+C0009,59,Perempuan,Jakarta,34,36,530924,288,Olahraga,19113264,21.0,9,2.7,1
+C0010,41,Laki-laki,Jakarta,66,127,227273,25,Elektronik,28863671,12.2,2,4.2,0
+C0011,22,Perempuan,Medan,60,136,540258,284,Elektronik,73475088,54.4,1,3.7,0
+C0012,35,Perempuan,Malang,38,112,358408,2,Kosmetik,40141696,70.1,4,4.9,0
+C0013,50,Laki-laki,Semarang,65,51,348037,83,Olahraga,17749887,76.3,8,4.7,0
+C0014,49,Laki-laki,Malang,47,79,516932,124,Olahraga,40837628,75.8,1,3.9,0
+C0015,52,Laki-laki,Jakarta,61,141,371998,271,Olahraga,52451718,33.9,3,4.7,1
+C0016,62,Laki-laki,Semarang,52,96,904295,265,Peralatan Rumah,86812320,9.7,3,1.3,1
+C0017,53,Laki-laki,Bandung,1,19,1430290,31,Fashion,27175510,5.4,0,4.4,0
+C0018,33,Perempuan,Makassar,28,139,308008,293,Olahraga,42813112,37.8,7,4.2,1
+C0019,24,Perempuan,Yogyakarta,55,106,960698,28,Kosmetik,101833988,52.3,10,1.4,1
+C0020,39,Laki-laki,Bandung,25,49,1095757,72,Peralatan Rumah,53692093,14.7,7,2.0,1
+C0021,46,Laki-laki,Surabaya,70,4,1939543,122,Fashion,7758172,32.5,7,1.9,1
+C0022,21,Laki-laki,Medan,1,100,567146,233,Grocery,56714600,33.8,8,3.6,1
+C0023,30,Perempuan,Bandung,8,149,1484687,32,Kosmetik,221218363,25.1,0,3.3,0
+C0024,51,Laki-laki,Surabaya,66,21,1710118,36,Olahraga,35912478,5.4,3,2.6,0
+C0025,54,Laki-laki,Surabaya,11,108,1331878,290,Olahraga,143842824,25.3,4,1.8,1
+C0026,33,Perempuan,Medan,17,77,941588,38,Elektronik,72502276,36.7,9,5.0,0
+C0027,31,Perempuan,Jakarta,45,18,1764577,190,Grocery,31762386,12.6,8,3.8,1
+C0028,59,Laki-laki,Semarang,14,35,565709,55,Kosmetik,19799815,44.3,4,2.1,0
+C0029,39,Laki-laki,Semarang,65,126,539686,27,Elektronik,68000436,50.7,4,1.2,0
+C0030,26,Perempuan,Jakarta,57,142,1426052,288,Elektronik,202499384,8.9,2,3.2,0
+C0031,55,Laki-laki,Medan,17,11,651104,21,Grocery,7162144,16.8,3,3.7,0
+C0032,53,Perempuan,Jakarta,31,42,1953602,91,Peralatan Rumah,82051284,2.0,5,4.1,0
+C0033,60,Laki-laki,Semarang,21,28,795956,20,Peralatan Rumah,22286768,17.8,7,2.4,1
+C0034,32,Laki-laki,Surabaya,25,103,690111,36,Grocery,71081433,28.1,8,2.6,0
+C0035,52,Perempuan,Surabaya,15,67,398207,136,Elektronik,26679869,8.7,6,2.4,1
+C0036,45,Laki-laki,Medan,25,66,136554,224,Elektronik,9012564,41.6,8,3.7,1
+C0037,65,Laki-laki,Yogyakarta,56,18,1900305,170,Olahraga,34205490,25.1,1,3.9,0
+C0038,37,Perempuan,Yogyakarta,52,76,1131104,99,Peralatan Rumah,85963904,53.2,6,3.7,0
+C0039,57,Perempuan,Medan,71,1,642556,108,Peralatan Rumah,642556,62.9,9,3.6,1
+C0040,46,Laki-laki,Makassar,22,22,603383,340,Kosmetik,13274426,49.5,1,4.3,0
+C0041,61,Perempuan,Bandung,26,38,97630,126,Peralatan Rumah,3709940,48.9,1,2.8,0
+C0042,54,Laki-laki,Medan,64,103,525770,336,Kosmetik,54154310,0.4,1,4.1,0
+C0043,62,Perempuan,Surabaya,72,64,1839067,63,Peralatan Rumah,117700288,10.7,7,3.7,0
+C0044,56,Perempuan,Makassar,65,110,1669610,281,Peralatan Rumah,183657100,71.8,7,2.8,1
+C0045,58,Perempuan,Makassar,31,71,907752,147,Fashion,64450392,21.7,5,4.6,0
+C0046,27,Laki-laki,Medan,20,55,175246,209,Grocery,9638530,43.4,6,1.2,1
+C0047,42,Laki-laki,Medan,62,2,1888346,153,Peralatan Rumah,3776692,68.3,6,3.2,1
+C0048,56,Laki-laki,Makassar,29,70,899880,15,Peralatan Rumah,62991600,26.9,10,4.2,0
+C0049,47,Laki-laki,Surabaya,51,145,1342850,43,Kosmetik,194713250,34.3,7,1.7,0
+C0050,38,Laki-laki,Makassar,42,87,1534398,195,Grocery,133492626,60.2,6,2.0,1
+C0051,19,Laki-laki,Yogyakarta,29,18,1573404,334,Elektronik,28321272,60.3,3,1.8,1
+C0052,27,Laki-laki,Jakarta,61,30,1149741,112,Peralatan Rumah,34492230,56.0,5,1.7,1
+C0053,65,Laki-laki,Jakarta,40,28,1178435,160,Olahraga,32996180,54.2,6,2.6,1
+C0054,22,Laki-laki,Malang,39,31,1602643,290,Elektronik,49681933,27.8,6,3.6,1
+C0055,59,Perempuan,Surabaya,54,126,255801,186,Kosmetik,32230926,71.3,7,3.8,0
+C0056,64,Perempuan,Makassar,60,112,1660182,304,Grocery,185940384,25.8,3,4.3,0
+C0057,46,Laki-laki,Makassar,49,87,105965,167,Fashion,9218955,39.0,5,4.2,0
+C0058,56,Perempuan,Surabaya,67,49,216945,209,Peralatan Rumah,10630305,44.4,3,3.8,1
+C0059,49,Perempuan,Surabaya,12,76,482113,355,Fashion,36640588,24.5,9,2.5,1
+C0060,40,Perempuan,Yogyakarta,46,117,578287,129,Fashion,67659579,9.7,3,2.3,1
+C0061,62,Laki-laki,Bandung,28,124,589174,302,Olahraga,73057576,47.7,1,4.3,0
+C0062,41,Laki-laki,Semarang,2,137,296837,24,Elektronik,40666669,44.3,2,3.6,0
+C0063,24,Laki-laki,Semarang,61,123,908914,95,Elektronik,111796422,20.2,7,1.5,0
+C0064,49,Laki-laki,Surabaya,20,39,1631727,156,Elektronik,63637353,79.5,1,3.2,0
+C0065,56,Laki-laki,Medan,58,114,629839,302,Peralatan Rumah,71801646,24.4,9,1.2,1
+C0066,24,Laki-laki,Bandung,34,21,356261,89,Olahraga,7481481,6.0,0,2.6,0
+C0067,48,Perempuan,Surabaya,30,74,1428564,360,Peralatan Rumah,105713736,5.7,3,4.7,1
+C0068,58,Laki-laki,Medan,15,140,488378,77,Grocery,68372920,66.1,1,1.2,0
+C0069,56,Perempuan,Makassar,16,120,1392922,359,Peralatan Rumah,167150640,75.4,8,3.2,1
+C0070,56,Laki-laki,Medan,42,65,100437,118,Kosmetik,6528405,66.9,9,3.3,0
+C0071,61,Perempuan,Surabaya,23,121,1061979,227,Grocery,128499459,14.5,9,2.7,1
+C0072,23,Perempuan,Yogyakarta,53,86,676064,54,Fashion,58141504,26.4,7,2.2,1
+C0073,53,Laki-laki,Makassar,12,81,542178,60,Peralatan Rumah,43916418,69.2,0,3.6,0
+C0074,44,Laki-laki,Bandung,67,93,1264136,256,Kosmetik,117564648,35.4,0,1.8,1
+C0075,36,Perempuan,Makassar,16,8,1947636,312,Fashion,15581088,56.8,4,3.2,1
+C0076,23,Laki-laki,Malang,60,31,1313034,79,Peralatan Rumah,40704054,74.6,4,3.0,0
+C0077,48,Perempuan,Bandung,59,142,332052,98,Olahraga,47151384,40.7,2,4.5,0
+C0078,44,Perempuan,Semarang,1,73,1465799,301,Olahraga,107003327,79.9,7,4.5,1
+C0079,48,Perempuan,Yogyakarta,71,140,785560,165,Fashion,109978400,78.5,3,3.3,0
+C0080,44,Laki-laki,Yogyakarta,61,98,802854,340,Kosmetik,78679692,78.5,7,4.9,1
+C0081,55,Perempuan,Malang,57,26,1075605,234,Elektronik,27965730,57.8,6,4.5,1
+C0082,22,Perempuan,Semarang,44,102,1317181,169,Kosmetik,134352462,68.7,6,4.8,1
+C0083,49,Laki-laki,Malang,31,74,1994981,47,Peralatan Rumah,147628594,78.3,10,3.8,0
+C0084,28,Perempuan,Surabaya,6,84,1602480,151,Grocery,134608320,30.0,2,2.0,0
+C0085,61,Laki-laki,Jakarta,23,21,1238509,196,Olahraga,26008689,54.7,7,4.7,0
+C0086,47,Perempuan,Makassar,33,3,1802872,239,Grocery,5408616,54.2,2,1.3,1
+C0087,55,Perempuan,Medan,33,117,1698343,102,Peralatan Rumah,198706131,68.3,1,1.9,0
+C0088,54,Perempuan,Semarang,3,102,585237,290,Kosmetik,59694174,62.3,0,4.6,1
+C0089,36,Laki-laki,Yogyakarta,29,49,1260738,348,Kosmetik,61776162,61.4,10,4.4,1
+C0090,58,Laki-laki,Semarang,57,9,1180169,68,Elektronik,10621521,72.8,5,4.0,0
+C0091,26,Perempuan,Semarang,22,66,1832395,247,Grocery,120938070,59.7,5,4.2,1
+C0092,22,Laki-laki,Bandung,51,143,763261,203,Elektronik,109146323,21.2,1,2.8,0
+C0093,61,Perempuan,Medan,48,28,1365931,242,Elektronik,38246068,49.6,8,2.3,1
+C0094,59,Laki-laki,Makassar,39,105,277518,24,Elektronik,29139390,24.3,7,1.5,0
+C0095,52,Laki-laki,Medan,59,95,1357448,357,Olahraga,128957560,33.5,2,4.5,0
+C0096,49,Perempuan,Semarang,5,95,473676,228,Fashion,44999220,68.4,1,4.9,0
+C0097,59,Perempuan,Surabaya,51,71,420127,63,Peralatan Rumah,29829017,7.3,3,3.6,0
+C0098,19,Laki-laki,Yogyakarta,32,33,1584607,106,Elektronik,52292031,66.4,8,1.8,1
+C0099,32,Perempuan,Jakarta,1,71,1723892,75,Fashion,122396332,43.2,2,1.4,0
+C0100,26,Laki-laki,Yogyakarta,31,83,80773,136,Elektronik,6704159,10.1,6,3.1,1
+C0101,48,Perempuan,Yogyakarta,66,28,931411,114,Olahraga,26079508,3.5,10,3.1,0
+C0102,19,Laki-laki,Makassar,52,110,1387890,252,Kosmetik,152667900,72.8,1,4.6,0
+C0103,27,Laki-laki,Jakarta,36,150,1119295,167,Peralatan Rumah,167894250,79.6,8,2.2,1
+C0104,45,Laki-laki,Malang,71,56,888636,117,Peralatan Rumah,49763616,27.1,7,2.6,1
+C0105,38,Perempuan,Yogyakarta,33,96,1909505,352,Peralatan Rumah,183312480,5.4,1,1.4,0
+C0106,65,Perempuan,Jakarta,72,16,1193607,288,Olahraga,19097712,26.4,1,2.6,0
+C0107,45,Laki-laki,Semarang,40,91,252021,260,Fashion,22933911,12.4,7,1.9,1
+C0108,53,Perempuan,Malang,36,147,491010,220,Olahraga,72178470,78.0,9,3.5,1
+C0109,19,Perempuan,Surabaya,24,70,1420263,159,Grocery,99418410,28.1,2,4.5,0
+C0110,43,Laki-laki,Jakarta,4,24,1504918,111,Peralatan Rumah,36118032,33.6,5,1.6,1
+C0111,38,Laki-laki,Surabaya,20,41,1521150,26,Kosmetik,62367150,6.5,7,3.6,0
+C0112,46,Perempuan,Semarang,28,132,271944,221,Elektronik,35896608,22.7,10,3.4,1
+C0113,37,Laki-laki,Bandung,51,15,64990,155,Fashion,974850,61.4,4,2.2,0
+C0114,49,Perempuan,Jakarta,17,98,1088536,118,Olahraga,106676528,44.7,10,4.2,0
+C0115,65,Laki-laki,Medan,3,118,1846267,161,Olahraga,217859506,34.3,6,3.8,1
+C0116,25,Perempuan,Surabaya,42,44,1612578,317,Peralatan Rumah,70953432,66.6,5,1.4,1
+C0117,33,Perempuan,Medan,68,21,821745,159,Kosmetik,17256645,27.2,5,4.1,0
+C0118,58,Laki-laki,Bandung,45,90,1468389,331,Fashion,132155010,18.9,2,2.0,0
+C0119,27,Laki-laki,Jakarta,64,119,1521169,297,Peralatan Rumah,181019111,54.5,9,3.6,1
+C0120,38,Perempuan,Jakarta,57,18,964396,324,Grocery,17359128,63.7,9,1.2,1
+C0121,37,Perempuan,Makassar,5,15,769038,147,Elektronik,11535570,51.6,1,3.5,0
+C0122,47,Laki-laki,Makassar,25,83,1229761,257,Fashion,102070163,76.6,7,1.4,1
+C0123,39,Laki-laki,Jakarta,6,64,1429862,225,Olahraga,91511168,41.8,2,2.5,0
+C0124,42,Perempuan,Yogyakarta,7,86,178528,49,Olahraga,15353408,54.3,4,2.0,1
+C0125,56,Laki-laki,Yogyakarta,11,150,1344044,180,Grocery,201606600,77.4,10,2.6,1
+C0126,23,Perempuan,Medan,43,33,1356727,351,Olahraga,44771991,7.5,10,2.7,1
+C0127,41,Perempuan,Jakarta,28,88,1897953,249,Fashion,167019864,18.1,2,1.6,0
+C0128,24,Laki-laki,Yogyakarta,17,97,350793,93,Kosmetik,34026921,61.7,2,3.9,0
+C0129,41,Laki-laki,Makassar,37,115,506306,123,Grocery,58225190,77.2,7,4.6,0
+C0130,61,Perempuan,Makassar,37,98,1030668,215,Fashion,101005464,65.4,9,1.6,1
+C0131,59,Perempuan,Yogyakarta,71,27,1437232,265,Elektronik,38805264,22.8,2,2.1,1
+C0132,27,Perempuan,Malang,29,116,1775028,14,Peralatan Rumah,205903248,4.3,8,2.5,0
+C0133,23,Perempuan,Bandung,4,82,1865111,333,Grocery,152939102,63.3,2,1.2,1
+C0134,48,Laki-laki,Makassar,58,2,1816422,10,Grocery,3632844,17.3,2,3.2,0
+C0135,51,Perempuan,Malang,37,61,637245,25,Fashion,38871945,33.6,9,2.8,0
+C0136,49,Laki-laki,Bandung,19,75,887016,315,Grocery,66526200,19.2,6,1.7,1
+C0137,51,Perempuan,Malang,68,140,1039289,260,Olahraga,145500460,1.6,7,1.2,1
+C0138,41,Perempuan,Surabaya,46,18,722365,337,Kosmetik,13002570,8.3,9,3.9,1
+C0139,20,Perempuan,Yogyakarta,23,119,1962597,246,Kosmetik,233549043,14.6,2,1.3,1
+C0140,47,Laki-laki,Semarang,26,12,1592663,22,Grocery,19111956,74.7,8,2.6,0
+C0141,48,Perempuan,Surabaya,25,74,746100,25,Kosmetik,55211400,26.6,1,4.2,0
+C0142,43,Perempuan,Medan,44,48,1017596,255,Grocery,48844608,73.9,8,2.1,1
+C0143,45,Laki-laki,Medan,24,140,622845,53,Elektronik,87198300,26.2,4,2.2,0
+C0144,45,Laki-laki,Makassar,45,115,132593,181,Olahraga,15248195,79.9,4,3.6,0
+C0145,21,Laki-laki,Medan,47,132,1612137,348,Fashion,212802084,76.2,2,4.4,0
+C0146,46,Laki-laki,Jakarta,9,61,1568105,188,Grocery,95654405,30.6,9,1.1,1
+C0147,46,Perempuan,Yogyakarta,57,20,1169147,272,Grocery,23382940,31.8,10,2.1,1
+C0148,19,Laki-laki,Makassar,67,100,1831408,61,Grocery,183140800,62.0,7,1.9,1
+C0149,62,Perempuan,Bandung,16,35,1713011,232,Fashion,59955385,71.9,7,5.0,1
+C0150,38,Perempuan,Malang,71,139,616206,154,Fashion,85652634,56.9,10,1.7,1
+C0151,32,Laki-laki,Bandung,18,61,1591227,14,Grocery,97064847,44.3,5,2.9,0
+C0152,26,Laki-laki,Malang,40,102,1999210,246,Olahraga,203919420,32.9,6,4.3,1
+C0153,38,Laki-laki,Makassar,60,133,721804,283,Kosmetik,95999932,47.0,2,2.7,0
+C0154,21,Laki-laki,Jakarta,39,43,365836,364,Fashion,15730948,27.7,8,4.6,1
+C0155,34,Laki-laki,Semarang,17,78,1248135,48,Olahraga,97354530,51.3,9,4.8,0
+C0156,60,Perempuan,Surabaya,4,21,138651,329,Olahraga,2911671,21.2,3,4.1,1
+C0157,58,Laki-laki,Makassar,70,75,1301719,155,Peralatan Rumah,97628925,19.6,10,2.6,0
+C0158,62,Laki-laki,Jakarta,57,107,994290,105,Grocery,106389030,48.5,5,4.4,0
+C0159,40,Perempuan,Jakarta,48,132,1145220,164,Fashion,151169040,37.3,4,2.8,0
+C0160,21,Perempuan,Medan,54,64,1927237,82,Grocery,123343168,74.7,5,1.8,0
+C0161,50,Perempuan,Makassar,40,128,95194,202,Olahraga,12184832,36.6,3,1.9,1
+C0162,21,Perempuan,Makassar,61,74,1096547,56,Peralatan Rumah,81144478,10.7,4,3.9,0
+C0163,41,Laki-laki,Medan,7,146,1145543,186,Olahraga,167249278,23.1,6,3.0,1
+C0164,35,Laki-laki,Jakarta,13,101,777737,174,Olahraga,78551437,75.1,2,1.8,0
+C0165,50,Laki-laki,Surabaya,5,36,1441504,243,Olahraga,51894144,36.6,9,4.6,1
+C0166,57,Perempuan,Jakarta,51,77,1207763,260,Olahraga,92997751,42.6,9,2.2,1
+C0167,41,Perempuan,Malang,54,150,649972,353,Kosmetik,97495800,2.1,7,2.1,1
+C0168,55,Laki-laki,Surabaya,62,44,1072253,318,Peralatan Rumah,47179132,11.8,10,2.0,1
+C0169,62,Laki-laki,Bandung,3,113,661700,78,Peralatan Rumah,74772100,55.2,6,3.0,0
+C0170,48,Laki-laki,Jakarta,67,54,1143729,340,Peralatan Rumah,61761366,42.0,5,4.8,1
+C0171,52,Perempuan,Yogyakarta,34,124,424915,127,Grocery,52689460,44.6,3,4.8,0
+C0172,36,Laki-laki,Makassar,41,123,730166,141,Grocery,89810418,9.7,10,3.2,1
+C0173,43,Perempuan,Jakarta,38,11,610879,41,Grocery,6719669,73.9,10,2.0,1
+C0174,30,Perempuan,Semarang,18,28,1250570,301,Fashion,35015960,19.4,10,4.6,1
+C0175,32,Laki-laki,Malang,53,85,1448848,52,Kosmetik,123152080,61.7,0,4.9,0
+C0176,28,Perempuan,Makassar,62,52,1524027,148,Grocery,79249404,22.8,0,4.6,0
+C0177,54,Laki-laki,Surabaya,23,107,1770378,91,Elektronik,189430446,79.8,6,4.2,0
+C0178,65,Perempuan,Surabaya,2,77,1157526,55,Grocery,89129502,22.8,10,3.2,0
+C0179,26,Perempuan,Semarang,25,29,694834,235,Kosmetik,20150186,20.6,2,1.1,1
+C0180,36,Laki-laki,Jakarta,52,110,1054797,45,Peralatan Rumah,116027670,53.5,2,4.9,0
+C0181,33,Laki-laki,Semarang,50,61,921134,137,Grocery,56189174,24.2,9,1.0,1
+C0182,62,Laki-laki,Surabaya,16,120,648272,208,Kosmetik,77792640,40.2,4,3.8,1
+C0183,36,Perempuan,Bandung,29,35,982455,233,Kosmetik,34385925,79.1,5,2.7,1
+C0184,48,Laki-laki,Bandung,11,135,921159,361,Grocery,124356465,6.2,9,1.4,1
+C0185,50,Laki-laki,Jakarta,22,84,1716248,227,Elektronik,144164832,54.4,9,3.0,1
+C0186,46,Laki-laki,Makassar,17,132,860078,289,Elektronik,113530296,44.7,10,4.2,1
+C0187,43,Perempuan,Surabaya,28,149,192408,217,Grocery,28668792,56.0,8,5.0,1
+C0188,22,Perempuan,Surabaya,37,105,400964,70,Kosmetik,42101220,78.3,10,4.9,0
+C0189,42,Perempuan,Medan,49,21,1381324,339,Olahraga,29007804,10.6,5,1.5,1
+C0190,43,Laki-laki,Bandung,1,6,1958057,238,Kosmetik,11748342,57.5,6,3.1,1
+C0191,33,Perempuan,Yogyakarta,20,71,417537,58,Elektronik,29645127,64.8,6,3.5,0
+C0192,19,Laki-laki,Bandung,9,26,1208191,229,Olahraga,31412966,53.8,0,2.0,0
+C0193,46,Laki-laki,Bandung,8,36,1032597,149,Fashion,37173492,65.3,9,2.3,1
+C0194,61,Perempuan,Bandung,39,37,1972106,267,Fashion,72967922,33.1,4,1.2,1
+C0195,65,Laki-laki,Medan,72,127,141424,177,Kosmetik,17960848,53.7,8,2.3,1
+C0196,27,Perempuan,Medan,24,138,973362,116,Grocery,134323956,68.6,2,4.2,0
+C0197,53,Perempuan,Medan,72,136,311481,125,Grocery,42361416,16.3,10,1.3,1
+C0198,41,Laki-laki,Bandung,7,69,785478,310,Olahraga,54197982,3.2,1,1.8,1
+C0199,64,Laki-laki,Makassar,27,86,641217,8,Fashion,55144662,75.0,1,4.0,0
+C0200,33,Laki-laki,Medan,31,142,677149,145,Peralatan Rumah,96155158,37.3,10,2.4,1
+C0201,50,Perempuan,Makassar,13,121,1535176,164,Fashion,185756296,29.7,6,1.2,1
+C0202,65,Laki-laki,Surabaya,34,142,1872779,297,Kosmetik,265934618,33.4,2,1.8,0
+C0203,54,Laki-laki,Makassar,71,87,551787,251,Kosmetik,48005469,51.3,7,2.8,1
+C0204,40,Laki-laki,Jakarta,70,126,408893,278,Kosmetik,51520518,76.6,8,1.1,1
+C0205,60,Laki-laki,Surabaya,53,36,1692962,119,Elektronik,60946632,56.6,0,1.9,0
+C0206,21,Perempuan,Makassar,3,2,1087814,211,Elektronik,2175628,1.3,4,3.1,1
+C0207,50,Perempuan,Jakarta,14,25,1072552,124,Fashion,26813800,49.6,4,4.3,0
+C0208,43,Laki-laki,Yogyakarta,52,118,1151754,357,Fashion,135906972,24.0,1,3.6,0
+C0209,20,Laki-laki,Medan,49,97,1127768,29,Kosmetik,109393496,0.8,2,1.3,0
+C0210,59,Perempuan,Malang,68,11,498045,355,Olahraga,5478495,38.0,0,4.7,0
+C0211,35,Laki-laki,Jakarta,41,5,1924865,301,Fashion,9624325,60.2,6,4.7,1
+C0212,54,Laki-laki,Medan,70,85,798500,72,Kosmetik,67872500,57.9,8,4.0,0
+C0213,24,Perempuan,Bandung,10,88,1230079,315,Olahraga,108246952,31.7,5,1.1,1
+C0214,46,Perempuan,Bandung,46,142,1885229,222,Fashion,267702518,54.4,10,2.5,1
+C0215,36,Laki-laki,Malang,11,69,350731,365,Kosmetik,24200439,12.3,6,2.3,1
+C0216,18,Perempuan,Makassar,47,70,249351,45,Fashion,17454570,34.5,8,3.2,0
+C0217,19,Laki-laki,Yogyakarta,71,24,1214003,167,Peralatan Rumah,29136072,1.0,6,2.6,0
+C0218,53,Laki-laki,Jakarta,49,44,320738,155,Grocery,14112472,39.4,1,1.7,0
+C0219,37,Perempuan,Malang,47,65,1891233,321,Peralatan Rumah,122930145,47.5,3,2.8,0
+C0220,18,Perempuan,Yogyakarta,49,85,908435,221,Kosmetik,77216975,77.9,2,2.2,1
+C0221,62,Laki-laki,Makassar,41,46,1930921,164,Grocery,88822366,58.8,10,3.0,1
+C0222,33,Perempuan,Medan,36,101,761780,289,Fashion,76939780,47.4,8,1.7,1
+C0223,19,Perempuan,Bandung,57,75,1671000,36,Peralatan Rumah,125325000,53.8,2,3.5,0
+C0224,60,Laki-laki,Medan,49,19,925680,307,Peralatan Rumah,17587920,46.6,8,3.0,1
+C0225,62,Perempuan,Surabaya,47,138,1207949,44,Elektronik,166696962,61.5,10,3.7,0
+C0226,57,Laki-laki,Medan,43,111,256592,51,Grocery,28481712,17.8,8,3.2,0
+C0227,32,Perempuan,Yogyakarta,51,119,1556067,302,Kosmetik,185171973,40.0,5,5.0,1
+C0228,36,Perempuan,Malang,15,37,729241,176,Peralatan Rumah,26981917,62.7,8,2.9,0
+C0229,46,Perempuan,Yogyakarta,9,77,137132,364,Elektronik,10559164,1.8,5,3.6,1
+C0230,28,Laki-laki,Jakarta,71,41,695430,219,Peralatan Rumah,28512630,18.5,6,3.5,1
+C0231,60,Perempuan,Medan,4,51,926671,220,Peralatan Rumah,47260221,0.4,3,1.8,1
+C0232,22,Laki-laki,Jakarta,47,84,434295,59,Grocery,36480780,53.7,7,3.1,0
+C0233,56,Perempuan,Medan,15,90,736371,235,Olahraga,66273390,13.8,10,3.8,1
+C0234,57,Laki-laki,Jakarta,41,31,515217,60,Fashion,15971727,29.9,2,3.0,0
+C0235,26,Perempuan,Medan,24,125,1289228,356,Kosmetik,161153500,74.5,2,3.2,0
+C0236,26,Laki-laki,Yogyakarta,58,14,1737768,5,Peralatan Rumah,24328752,10.9,6,4.9,0
+C0237,49,Perempuan,Makassar,54,114,1002964,43,Olahraga,114337896,2.5,3,2.2,0
+C0238,52,Perempuan,Jakarta,59,145,1497911,254,Olahraga,217197095,40.9,9,1.5,1
+C0239,41,Laki-laki,Makassar,70,56,1980063,53,Kosmetik,110883528,66.4,3,2.2,1
+C0240,46,Perempuan,Yogyakarta,12,113,1737316,61,Fashion,196316708,16.8,9,3.8,0
+C0241,57,Perempuan,Jakarta,18,53,1636383,31,Olahraga,86728299,28.1,4,3.4,0
+C0242,63,Perempuan,Semarang,35,132,1971702,348,Elektronik,260264664,10.8,6,4.7,1
+C0243,59,Laki-laki,Jakarta,32,38,1437220,127,Kosmetik,54614360,31.4,2,3.3,0
+C0244,44,Perempuan,Makassar,10,24,835559,143,Kosmetik,20053416,74.9,5,2.8,0
+C0245,55,Laki-laki,Malang,59,92,1707707,274,Peralatan Rumah,157109044,17.4,6,4.3,1
+C0246,38,Perempuan,Yogyakarta,71,148,304659,249,Grocery,45089532,71.5,0,1.2,1
+C0247,47,Laki-laki,Malang,21,113,940210,220,Fashion,106243730,79.7,2,4.5,0
+C0248,35,Laki-laki,Yogyakarta,33,22,775095,333,Fashion,17052090,4.1,10,2.2,1
+C0249,32,Perempuan,Malang,13,1,466171,40,Fashion,466171,47.5,8,3.7,0
+C0250,62,Perempuan,Malang,55,34,981515,118,Peralatan Rumah,33371510,7.1,1,1.4,0
+C0251,37,Laki-laki,Medan,18,37,183403,289,Elektronik,6785911,48.8,2,2.8,0
+C0252,58,Laki-laki,Medan,57,56,219042,52,Fashion,12266352,60.2,9,3.9,0
+C0253,45,Perempuan,Jakarta,32,71,1307010,128,Olahraga,92797710,48.1,9,2.1,1
+C0254,19,Perempuan,Bandung,67,131,417861,201,Grocery,54739791,51.7,3,3.0,0
+C0255,49,Laki-laki,Surabaya,47,82,307367,292,Peralatan Rumah,25204094,29.2,10,1.7,1
+C0256,22,Laki-laki,Malang,2,68,470699,31,Peralatan Rumah,32007532,40.5,10,3.9,1
+C0257,45,Perempuan,Malang,69,138,1251292,143,Elektronik,172678296,24.8,8,4.7,1
+C0258,27,Perempuan,Medan,9,80,1412418,123,Elektronik,112993440,19.6,6,1.5,1
+C0259,21,Perempuan,Jakarta,16,4,1430406,360,Elektronik,5721624,13.1,5,3.1,1
+C0260,64,Perempuan,Jakarta,48,33,1512064,138,Kosmetik,49898112,70.9,0,2.3,0
+C0261,51,Laki-laki,Semarang,10,128,937636,185,Elektronik,120017408,40.0,9,1.7,1
+C0262,24,Laki-laki,Bandung,66,1,135874,7,Fashion,135874,3.7,5,2.5,0
+C0263,20,Perempuan,Bandung,42,64,861700,164,Grocery,55148800,66.1,9,2.5,1
+C0264,21,Laki-laki,Bandung,67,12,1910455,36,Peralatan Rumah,22925460,69.3,4,2.3,0
+C0265,18,Perempuan,Bandung,38,145,1579789,319,Fashion,229069405,37.1,9,4.9,1
+C0266,30,Laki-laki,Jakarta,1,105,96625,278,Grocery,10145625,50.9,0,4.8,0
+C0267,60,Perempuan,Semarang,14,53,1083138,122,Peralatan Rumah,57406314,39.4,0,4.9,0
+C0268,35,Laki-laki,Surabaya,30,134,855461,191,Peralatan Rumah,114631774,78.0,1,3.3,0
+C0269,58,Perempuan,Malang,8,112,1341766,67,Fashion,150277792,23.3,5,4.7,0
+C0270,65,Perempuan,Yogyakarta,58,70,505542,104,Fashion,35387940,62.4,9,1.4,1
+C0271,46,Perempuan,Yogyakarta,53,31,1095053,107,Peralatan Rumah,33946643,24.7,4,4.4,0
+C0272,61,Perempuan,Surabaya,28,84,339231,365,Fashion,28495404,77.5,6,3.1,1
+C0273,34,Laki-laki,Surabaya,52,116,1134110,282,Fashion,131556760,7.6,1,4.2,0
+C0274,18,Laki-laki,Bandung,17,51,1656163,191,Kosmetik,84464313,50.4,10,1.3,1
+C0275,22,Laki-laki,Malang,26,114,1628132,48,Grocery,185607048,9.8,7,1.2,1
+C0276,45,Perempuan,Makassar,4,98,1382265,89,Grocery,135461970,17.2,2,2.1,0
+C0277,27,Laki-laki,Bandung,38,128,853385,282,Peralatan Rumah,109233280,4.9,4,2.5,0
+C0278,59,Laki-laki,Surabaya,49,92,985385,249,Grocery,90655420,73.0,8,2.3,1
+C0279,19,Perempuan,Bandung,4,72,164253,242,Olahraga,11826216,28.6,9,5.0,1
+C0280,24,Laki-laki,Bandung,35,137,1641756,29,Fashion,224920572,46.1,6,2.4,1
+C0281,29,Laki-laki,Bandung,41,92,1832261,15,Kosmetik,168568012,56.0,9,3.3,0
+C0282,30,Perempuan,Semarang,23,126,124029,29,Fashion,15627654,48.1,0,3.1,0
+C0283,57,Laki-laki,Jakarta,44,46,1841623,166,Elektronik,84714658,1.8,9,3.8,0
+C0284,25,Perempuan,Malang,48,102,1192732,173,Grocery,121658664,25.8,2,3.9,0
+C0285,58,Perempuan,Yogyakarta,23,144,1402443,315,Grocery,201951792,17.9,9,4.3,1
+C0286,64,Perempuan,Jakarta,23,1,1900137,294,Peralatan Rumah,1900137,68.1,9,1.1,1
+C0287,57,Laki-laki,Malang,64,37,695778,40,Fashion,25743786,27.7,5,1.7,1
+C0288,23,Perempuan,Makassar,2,68,458884,355,Elektronik,31204112,28.0,1,3.9,0
+C0289,46,Perempuan,Jakarta,53,127,1769453,180,Olahraga,224720531,30.0,7,4.2,1
+C0290,61,Laki-laki,Jakarta,58,19,1608429,18,Grocery,30560151,1.6,4,4.8,0
+C0291,28,Perempuan,Jakarta,10,141,1886577,48,Grocery,266007357,47.5,9,4.6,0
+C0292,45,Laki-laki,Medan,21,14,247453,106,Fashion,3464342,32.7,8,3.9,1
+C0293,34,Perempuan,Semarang,31,25,146789,293,Olahraga,3669725,67.2,2,1.2,0
+C0294,23,Perempuan,Makassar,26,25,100185,88,Kosmetik,2504625,23.3,1,2.9,0
+C0295,43,Perempuan,Makassar,34,24,1301639,199,Fashion,31239336,29.7,6,2.5,0
+C0296,34,Perempuan,Makassar,34,58,1682304,289,Elektronik,97573632,12.1,10,1.4,1
+C0297,52,Perempuan,Bandung,71,16,1689554,268,Peralatan Rumah,27032864,77.3,10,4.5,1
+C0298,33,Perempuan,Semarang,11,102,1810416,18,Olahraga,184662432,45.7,8,4.2,0
+C0299,57,Laki-laki,Malang,58,45,1900670,86,Fashion,85530150,64.7,2,1.2,0
+C0300,61,Perempuan,Bandung,19,67,673512,35,Elektronik,45125304,31.0,6,3.2,0
+C0301,51,Perempuan,Surabaya,67,108,269412,77,Fashion,29096496,45.3,9,4.0,0
+C0302,24,Laki-laki,Semarang,69,89,1761892,136,Peralatan Rumah,156808388,52.4,9,3.4,0
+C0303,35,Perempuan,Jakarta,52,10,821796,170,Kosmetik,8217960,19.0,7,4.7,1
+C0304,19,Perempuan,Semarang,40,72,1693551,357,Kosmetik,121935672,7.9,3,1.5,1
+C0305,46,Perempuan,Semarang,54,23,416475,109,Peralatan Rumah,9578925,59.3,8,4.5,1
+C0306,50,Laki-laki,Malang,40,130,836601,269,Olahraga,108758130,2.3,3,4.5,0
+C0307,21,Laki-laki,Surabaya,59,13,1840161,361,Fashion,23922093,21.9,7,3.0,1
+C0308,25,Laki-laki,Bandung,48,126,1208385,91,Peralatan Rumah,152256510,47.0,5,2.4,1
+C0309,34,Laki-laki,Semarang,4,99,146820,293,Fashion,14535180,68.6,10,1.9,1
+C0310,59,Perempuan,Surabaya,2,122,1827455,332,Fashion,222949510,48.1,0,1.9,1
+C0311,37,Perempuan,Medan,49,90,945046,112,Peralatan Rumah,85054140,24.2,8,4.3,0
+C0312,24,Laki-laki,Yogyakarta,72,73,632028,56,Peralatan Rumah,46138044,5.1,4,3.6,0
+C0313,34,Perempuan,Bandung,20,133,1542675,30,Olahraga,205175775,32.3,5,3.7,0
+C0314,59,Perempuan,Semarang,34,108,838968,19,Olahraga,90608544,56.6,9,4.3,0
+C0315,63,Laki-laki,Makassar,46,130,635380,88,Kosmetik,82599400,70.1,2,2.2,0
+C0316,65,Perempuan,Jakarta,43,23,483394,115,Kosmetik,11118062,69.7,6,4.2,0
+C0317,34,Perempuan,Makassar,16,121,154670,325,Olahraga,18715070,46.4,9,1.3,1
+C0318,50,Laki-laki,Medan,68,77,855559,78,Fashion,65878043,79.4,5,2.6,0
+C0319,47,Laki-laki,Yogyakarta,24,21,1000783,324,Fashion,21016443,25.1,0,1.0,0
+C0320,28,Laki-laki,Makassar,12,34,1248235,325,Peralatan Rumah,42439990,32.3,7,2.5,1
+C0321,30,Perempuan,Surabaya,42,136,421625,347,Elektronik,57341000,50.1,3,1.9,1
+C0322,37,Laki-laki,Malang,50,129,1197908,86,Elektronik,154530132,65.9,4,4.8,0
+C0323,51,Perempuan,Medan,18,88,1992471,251,Grocery,175337448,60.0,2,4.8,0
+C0324,43,Laki-laki,Bandung,29,34,461821,12,Olahraga,15701914,40.4,1,2.5,0
+C0325,20,Perempuan,Semarang,69,13,1208152,25,Kosmetik,15705976,8.6,0,1.2,0
+C0326,46,Perempuan,Malang,71,65,975073,79,Fashion,63379745,55.6,10,1.0,1
+C0327,24,Perempuan,Jakarta,54,27,1047590,317,Elektronik,28284930,22.6,1,3.0,0
+C0328,34,Laki-laki,Yogyakarta,53,76,362729,281,Peralatan Rumah,27567404,72.8,7,2.3,1
+C0329,60,Laki-laki,Malang,64,39,1901420,262,Elektronik,74155380,57.9,1,4.6,0
+C0330,47,Perempuan,Semarang,60,13,244627,90,Elektronik,3180151,68.2,5,4.2,0
+C0331,65,Laki-laki,Malang,6,3,1711398,340,Kosmetik,5134194,13.6,5,4.6,1
+C0332,35,Laki-laki,Yogyakarta,44,47,271972,205,Peralatan Rumah,12782684,21.7,6,3.8,1
+C0333,44,Laki-laki,Malang,17,16,1964060,82,Elektronik,31424960,33.3,9,2.9,0
+C0334,46,Laki-laki,Medan,46,8,1732023,67,Peralatan Rumah,13856184,73.6,1,4.6,0
+C0335,22,Perempuan,Yogyakarta,2,135,1546681,296,Kosmetik,208801935,45.2,10,4.5,1
+C0336,62,Laki-laki,Medan,32,124,724212,347,Kosmetik,89802288,30.8,8,4.6,1
+C0337,18,Laki-laki,Makassar,64,43,195987,252,Grocery,8427441,19.3,4,1.2,1
+C0338,59,Perempuan,Medan,31,21,945234,294,Peralatan Rumah,19849914,7.0,7,2.8,1
+C0339,49,Laki-laki,Malang,52,106,119872,282,Elektronik,12706432,66.1,9,4.9,1
+C0340,50,Laki-laki,Makassar,44,94,1659356,115,Peralatan Rumah,155979464,26.6,9,3.4,1
+C0341,41,Perempuan,Malang,13,57,54284,182,Kosmetik,3094188,77.2,4,3.2,0
+C0342,24,Laki-laki,Jakarta,64,36,1652585,210,Elektronik,59493060,20.3,3,1.8,1
+C0343,43,Laki-laki,Makassar,25,87,260143,213,Elektronik,22632441,74.1,10,3.4,1
+C0344,46,Perempuan,Jakarta,64,2,1084210,25,Olahraga,2168420,74.8,9,2.9,0
+C0345,29,Laki-laki,Jakarta,14,100,1332168,311,Grocery,133216800,40.3,6,2.7,1
+C0346,62,Laki-laki,Semarang,51,88,1942459,232,Fashion,170936392,11.1,9,3.8,1
+C0347,37,Perempuan,Bandung,26,54,1267127,149,Kosmetik,68424858,27.6,10,1.5,1
+C0348,29,Perempuan,Malang,46,144,986721,293,Kosmetik,142087824,56.8,10,4.0,1
+C0349,36,Perempuan,Surabaya,67,28,99281,75,Elektronik,2779868,53.6,3,2.1,1
+C0350,36,Perempuan,Jakarta,8,76,447802,278,Elektronik,34032952,28.7,7,1.4,1
+C0351,65,Laki-laki,Medan,31,131,1579399,357,Grocery,206901269,55.4,0,4.7,0
+C0352,61,Perempuan,Surabaya,2,65,446020,227,Fashion,28991300,72.9,10,2.5,1
+C0353,65,Laki-laki,Bandung,38,115,395981,350,Elektronik,45537815,15.0,2,3.9,0
+C0354,20,Perempuan,Semarang,72,68,303630,300,Grocery,20646840,0.5,7,3.8,1
+C0355,27,Perempuan,Surabaya,39,126,1590321,282,Grocery,200380446,5.8,5,3.1,1
+C0356,51,Laki-laki,Jakarta,54,140,1097220,48,Grocery,153610800,17.7,3,3.7,0
+C0357,36,Laki-laki,Makassar,72,3,273708,178,Peralatan Rumah,821124,19.2,10,3.5,1
+C0358,20,Perempuan,Medan,15,99,550352,145,Elektronik,54484848,72.9,5,3.1,1
+C0359,49,Laki-laki,Semarang,25,83,1052095,50,Fashion,87323885,77.7,8,3.1,0
+C0360,31,Laki-laki,Medan,14,53,1098621,360,Kosmetik,58226913,62.0,10,4.3,1
+C0361,61,Laki-laki,Surabaya,59,85,123878,38,Elektronik,10529630,14.2,4,3.2,0
+C0362,32,Perempuan,Medan,50,116,1278924,222,Grocery,148355184,1.4,10,1.5,1
+C0363,64,Laki-laki,Surabaya,10,92,1859693,55,Grocery,171091756,63.0,4,3.4,0
+C0364,46,Perempuan,Medan,4,122,354831,113,Fashion,43289382,59.7,8,2.2,1
+C0365,37,Perempuan,Surabaya,71,143,325679,22,Elektronik,46572097,45.8,6,3.1,0
+C0366,37,Laki-laki,Yogyakarta,28,106,1815975,263,Fashion,192493350,12.9,3,3.5,0
+C0367,25,Laki-laki,Surabaya,71,119,1307115,38,Grocery,155546685,53.7,4,1.4,0
+C0368,49,Perempuan,Yogyakarta,17,61,245088,318,Elektronik,14950368,72.0,5,2.9,1
+C0369,60,Perempuan,Jakarta,47,81,1919385,87,Elektronik,155470185,25.1,3,3.8,0
+C0370,35,Perempuan,Jakarta,43,123,952554,184,Grocery,117164142,39.0,1,1.7,0
+C0371,35,Laki-laki,Bandung,34,20,1468479,10,Olahraga,29369580,50.5,9,3.3,0
+C0372,31,Laki-laki,Semarang,70,139,970603,77,Grocery,134913817,31.4,9,3.9,0
+C0373,47,Laki-laki,Medan,47,129,70654,123,Olahraga,9114366,54.7,8,1.6,1
+C0374,54,Laki-laki,Makassar,46,11,476697,250,Fashion,5243667,5.0,5,1.9,1
+C0375,51,Perempuan,Medan,61,117,1769026,21,Kosmetik,206976042,25.9,8,3.5,0
+C0376,65,Perempuan,Jakarta,49,97,762329,335,Elektronik,73945913,41.3,6,4.9,1
+C0377,43,Perempuan,Yogyakarta,63,124,1779985,4,Olahraga,220718140,70.6,7,1.7,0
+C0378,59,Perempuan,Bandung,20,48,356847,309,Kosmetik,17128656,65.4,10,1.9,1
+C0379,64,Laki-laki,Makassar,62,123,460873,83,Kosmetik,56687379,66.7,0,2.0,0
+C0380,55,Laki-laki,Jakarta,66,11,1787055,76,Elektronik,19657605,13.3,2,3.1,0
+C0381,54,Laki-laki,Semarang,11,56,925947,242,Peralatan Rumah,51853032,13.6,6,3.4,1
+C0382,29,Perempuan,Jakarta,44,117,1213240,36,Fashion,141949080,30.3,2,1.4,0
+C0383,50,Perempuan,Jakarta,13,46,977945,315,Olahraga,44985470,3.1,8,3.0,1
+C0384,48,Laki-laki,Surabaya,56,134,870334,23,Kosmetik,116624756,42.4,3,4.8,0
+C0385,42,Perempuan,Malang,55,35,546310,120,Elektronik,19120850,22.7,8,2.6,0
+C0386,63,Laki-laki,Malang,67,2,781308,106,Kosmetik,1562616,64.3,6,2.4,1
+C0387,59,Perempuan,Semarang,69,109,1151107,314,Grocery,125470663,79.3,6,4.0,1
+C0388,53,Perempuan,Jakarta,48,144,1132077,130,Grocery,163019088,46.2,6,3.9,1
+C0389,60,Laki-laki,Bandung,58,42,245543,261,Peralatan Rumah,10312806,62.9,8,3.5,1
+C0390,21,Laki-laki,Medan,1,24,1655348,242,Olahraga,39728352,34.8,1,2.1,1
+C0391,56,Laki-laki,Medan,52,134,608615,306,Elektronik,81554410,75.7,2,3.6,0
+C0392,30,Perempuan,Bandung,5,131,1055837,119,Olahraga,138314647,13.6,0,2.4,1
+C0393,28,Laki-laki,Semarang,52,91,1355841,208,Olahraga,123381531,16.0,0,3.9,0
+C0394,23,Perempuan,Yogyakarta,45,71,491276,100,Peralatan Rumah,34880596,74.4,9,1.0,0
+C0395,50,Laki-laki,Malang,65,76,712933,60,Olahraga,54182908,76.5,8,4.3,0
+C0396,62,Perempuan,Medan,62,63,1527073,235,Kosmetik,96205599,36.9,9,4.4,1
+C0397,34,Laki-laki,Medan,29,59,1610315,212,Grocery,95008585,41.3,0,3.8,0
+C0398,36,Laki-laki,Medan,44,20,1131375,92,Peralatan Rumah,22627500,25.1,3,4.6,0
+C0399,65,Laki-laki,Makassar,26,61,1484087,136,Fashion,90529307,18.3,3,4.3,0
+C0400,24,Laki-laki,Malang,64,2,1540276,278,Elektronik,3080552,67.8,5,3.5,1
+C0401,54,Perempuan,Makassar,24,131,596520,114,Olahraga,78144120,10.3,8,4.2,0
+C0402,52,Laki-laki,Yogyakarta,51,45,941532,62,Kosmetik,42368940,41.5,5,3.8,0
+C0403,31,Perempuan,Malang,42,93,1244917,133,Fashion,115777281,43.9,3,2.1,1
+C0404,39,Perempuan,Jakarta,64,109,460538,359,Grocery,50198642,29.2,6,2.1,1
+C0405,26,Laki-laki,Malang,35,61,1132913,196,Fashion,69107693,11.7,2,2.9,0
+C0406,44,Perempuan,Jakarta,67,137,1455093,250,Grocery,199347741,20.1,9,1.2,1
+C0407,28,Laki-laki,Bandung,33,122,1685995,50,Peralatan Rumah,205691390,59.6,4,2.4,0
+C0408,34,Perempuan,Surabaya,53,32,734626,348,Olahraga,23508032,15.9,9,3.6,1
+C0409,36,Perempuan,Yogyakarta,66,125,1560752,229,Elektronik,195094000,30.5,4,2.9,1
+C0410,28,Perempuan,Medan,52,19,204268,176,Fashion,3881092,25.1,10,2.2,1
+C0411,59,Perempuan,Semarang,57,93,1508396,267,Peralatan Rumah,140280828,33.1,2,4.4,0
+C0412,33,Perempuan,Malang,27,43,824239,49,Elektronik,35442277,74.9,7,3.2,0
+C0413,43,Laki-laki,Malang,34,40,214407,200,Grocery,8576280,18.3,4,2.8,0
+C0414,51,Laki-laki,Surabaya,5,92,1727719,167,Peralatan Rumah,158950148,37.4,8,4.7,1
+C0415,26,Laki-laki,Makassar,56,135,1297584,274,Grocery,175173840,72.7,7,3.2,1
+C0416,46,Perempuan,Yogyakarta,53,67,353649,6,Elektronik,23694483,41.9,2,2.4,0
+C0417,18,Perempuan,Makassar,39,3,1543445,150,Olahraga,4630335,18.5,0,3.2,0
+C0418,53,Perempuan,Medan,32,42,1444129,331,Peralatan Rumah,60653418,66.3,3,2.1,1
+C0419,33,Perempuan,Semarang,69,69,855163,36,Fashion,59006247,10.9,1,3.5,0
+C0420,35,Perempuan,Bandung,42,5,346691,274,Elektronik,1733455,14.9,1,2.1,1
+C0421,46,Laki-laki,Bandung,12,39,78713,112,Grocery,3069807,33.6,7,5.0,1
+C0422,20,Perempuan,Malang,19,15,569682,201,Elektronik,8545230,43.5,2,1.8,1
+C0423,42,Laki-laki,Malang,32,99,1553889,227,Fashion,153835011,59.0,0,1.8,1
+C0424,24,Laki-laki,Makassar,50,80,1875620,82,Kosmetik,150049600,58.3,8,3.1,0
+C0425,58,Perempuan,Bandung,47,14,1734132,112,Elektronik,24277848,18.9,6,2.3,1
+C0426,35,Laki-laki,Medan,32,3,1939228,298,Kosmetik,5817684,38.0,9,1.6,1
+C0427,33,Laki-laki,Makassar,12,87,1865155,321,Elektronik,162268485,4.8,10,1.6,1
+C0428,24,Laki-laki,Makassar,30,82,1964268,331,Grocery,161069976,64.4,7,3.9,1
+C0429,42,Perempuan,Jakarta,33,11,996339,225,Olahraga,10959729,23.6,7,1.8,1
+C0430,40,Perempuan,Makassar,36,142,362670,272,Fashion,51499140,36.0,4,3.2,0
+C0431,58,Perempuan,Jakarta,3,94,1563232,123,Grocery,146943808,57.7,10,4.9,1
+C0432,30,Perempuan,Jakarta,37,83,849119,165,Elektronik,70476877,7.7,10,1.3,1
+C0433,26,Laki-laki,Surabaya,26,28,996472,51,Elektronik,27901216,45.7,6,3.6,0
+C0434,62,Perempuan,Surabaya,47,57,1231610,37,Elektronik,70201770,74.4,3,3.6,0
+C0435,23,Perempuan,Surabaya,47,143,1499781,213,Grocery,214468683,63.5,0,4.3,0
+C0436,20,Laki-laki,Semarang,10,56,1923144,50,Elektronik,107696064,58.0,8,2.5,0
+C0437,60,Laki-laki,Jakarta,72,143,859610,55,Kosmetik,122924230,46.1,10,2.8,0
+C0438,24,Laki-laki,Jakarta,71,103,1034151,337,Fashion,106517553,42.7,9,2.8,1
+C0439,38,Perempuan,Yogyakarta,53,111,1661002,166,Olahraga,184371222,19.3,8,1.9,1
+C0440,65,Perempuan,Yogyakarta,58,115,1921658,1,Kosmetik,220990670,2.8,4,3.4,0
+C0441,37,Laki-laki,Semarang,29,55,1718655,12,Kosmetik,94526025,65.8,8,3.0,0
+C0442,54,Laki-laki,Malang,5,118,743529,71,Grocery,87736422,29.4,9,2.0,1
+C0443,37,Laki-laki,Medan,28,20,1460982,248,Fashion,29219640,39.1,9,4.3,1
+C0444,59,Perempuan,Surabaya,49,21,1571238,172,Grocery,32995998,70.4,6,2.7,1
+C0445,32,Laki-laki,Medan,7,79,1072548,164,Olahraga,84731292,45.2,5,3.0,0
+C0446,21,Perempuan,Makassar,65,24,483067,149,Peralatan Rumah,11593608,11.8,5,1.3,1
+C0447,21,Perempuan,Semarang,11,103,1028555,358,Fashion,105941165,61.0,7,3.2,1
+C0448,59,Laki-laki,Bandung,32,19,569201,221,Grocery,10814819,54.8,9,1.4,1
+C0449,45,Perempuan,Yogyakarta,25,83,721824,336,Elektronik,59911392,61.6,2,5.0,0
+C0450,46,Laki-laki,Makassar,6,60,439386,192,Fashion,26363160,60.6,1,1.4,0
+C0451,57,Laki-laki,Semarang,2,88,1402901,57,Grocery,123455288,36.0,0,2.3,0
+C0452,31,Laki-laki,Semarang,71,124,1264932,73,Kosmetik,156851568,55.9,0,2.5,0
+C0453,51,Laki-laki,Semarang,22,16,603826,357,Olahraga,9661216,21.7,7,3.6,1
+C0454,42,Perempuan,Yogyakarta,14,5,620366,333,Peralatan Rumah,3101830,18.5,6,3.0,1
+C0455,38,Perempuan,Malang,24,51,1026269,235,Olahraga,52339719,74.1,0,1.2,1
+C0456,37,Perempuan,Makassar,51,41,85826,351,Grocery,3518866,28.4,4,1.9,1
+C0457,50,Perempuan,Surabaya,33,100,1786284,16,Olahraga,178628400,75.9,3,1.6,1
+C0458,60,Laki-laki,Malang,49,134,1923181,314,Kosmetik,257706254,54.9,6,2.0,1
+C0459,37,Perempuan,Makassar,70,34,453177,71,Olahraga,15408018,43.3,3,4.5,0
+C0460,63,Laki-laki,Medan,19,145,1838369,163,Elektronik,266563505,44.6,1,1.7,1
+C0461,27,Laki-laki,Yogyakarta,53,106,641529,327,Kosmetik,68002074,21.9,3,1.4,1
+C0462,57,Perempuan,Bandung,30,60,1390387,184,Elektronik,83423220,55.1,7,1.5,1
+C0463,48,Perempuan,Jakarta,50,126,974001,84,Fashion,122724126,18.1,6,4.1,0
+C0464,35,Perempuan,Bandung,26,53,178966,225,Olahraga,9485198,39.2,5,4.5,1
+C0465,45,Perempuan,Surabaya,49,81,818594,293,Olahraga,66306114,42.9,10,4.5,1
+C0466,51,Laki-laki,Makassar,59,11,1761671,126,Olahraga,19378381,43.0,0,3.2,0
+C0467,58,Laki-laki,Bandung,38,113,826178,156,Grocery,93358114,36.9,6,2.2,1
+C0468,62,Laki-laki,Makassar,58,24,1459161,58,Fashion,35019864,62.3,8,1.5,1
+C0469,46,Laki-laki,Jakarta,59,52,1770969,47,Grocery,92090388,25.9,10,4.6,0
+C0470,63,Laki-laki,Malang,15,116,1286441,44,Olahraga,149227156,56.6,8,3.4,0
+C0471,53,Perempuan,Surabaya,22,86,1152709,338,Fashion,99132974,13.0,2,1.7,1
+C0472,44,Perempuan,Semarang,58,74,1271583,61,Fashion,94097142,76.8,0,3.5,0
+C0473,47,Perempuan,Makassar,70,2,1235569,253,Fashion,2471138,17.3,10,2.9,1
+C0474,23,Laki-laki,Bandung,71,72,1258544,286,Fashion,90615168,3.9,2,1.2,1
+C0475,27,Laki-laki,Semarang,43,23,145611,214,Fashion,3349053,12.9,4,3.4,1
+C0476,56,Laki-laki,Makassar,47,10,231596,154,Grocery,2315960,29.5,6,4.3,1
+C0477,53,Laki-laki,Semarang,61,35,287945,141,Grocery,10078075,42.2,8,1.8,1
+C0478,21,Laki-laki,Malang,62,74,882755,163,Grocery,65323870,42.0,9,2.4,1
+C0479,54,Perempuan,Makassar,64,47,1773144,120,Kosmetik,83337768,23.2,3,1.0,0
+C0480,58,Laki-laki,Bandung,54,106,138710,180,Olahraga,14703260,64.5,3,1.0,0
+C0481,36,Perempuan,Malang,40,77,1038045,166,Elektronik,79929465,9.1,5,2.4,1
+C0482,57,Laki-laki,Jakarta,25,85,1675959,345,Peralatan Rumah,142456515,73.3,0,3.6,0
+C0483,58,Perempuan,Yogyakarta,60,106,1859190,29,Olahraga,197074140,23.9,10,2.3,1
+C0484,31,Perempuan,Yogyakarta,9,39,596897,16,Grocery,23278983,78.7,10,3.1,0
+C0485,56,Perempuan,Jakarta,15,79,1425269,162,Kosmetik,112596251,2.5,6,1.3,1
+C0486,41,Perempuan,Semarang,28,135,639521,58,Grocery,86335335,62.8,3,4.7,0
+C0487,19,Perempuan,Jakarta,25,88,1851092,269,Grocery,162896096,62.0,2,4.1,0
+C0488,51,Laki-laki,Bandung,5,118,805797,268,Elektronik,95084046,0.3,0,3.7,0
+C0489,23,Perempuan,Makassar,6,27,1065127,338,Kosmetik,28758429,25.0,9,4.0,1
+C0490,31,Perempuan,Bandung,25,74,589467,164,Peralatan Rumah,43620558,53.7,4,1.6,0
+C0491,18,Laki-laki,Bandung,70,90,1121263,139,Fashion,100913670,75.5,4,3.3,0
+C0492,37,Perempuan,Makassar,7,34,106536,346,Elektronik,3622224,8.5,0,1.3,1
+C0493,63,Perempuan,Yogyakarta,40,86,1644012,344,Olahraga,141385032,6.3,7,3.3,1
+C0494,62,Perempuan,Malang,59,80,1384732,364,Peralatan Rumah,110778560,37.6,3,1.6,1
+C0495,34,Perempuan,Medan,24,85,1588118,167,Peralatan Rumah,134990030,39.0,1,2.9,0
+C0496,47,Laki-laki,Semarang,45,148,298418,53,Peralatan Rumah,44165864,65.4,1,2.3,0
+C0497,37,Perempuan,Medan,53,62,1260706,281,Fashion,78163772,77.9,6,1.3,1
+C0498,62,Perempuan,Medan,44,140,1403560,89,Kosmetik,196498400,53.6,9,4.3,0
+C0499,56,Perempuan,Yogyakarta,72,25,1652945,91,Grocery,41323625,76.5,1,3.4,0
+C0500,56,Perempuan,Yogyakarta,64,16,226539,72,Olahraga,3624624,72.3,10,4.2,0
